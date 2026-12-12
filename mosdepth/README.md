@@ -26,6 +26,6 @@ Coverage values are relative to each sample's median window depth. They are not 
 
 ## Citation
 
-If you use this notebook or its analyses in your research, please cite [Huang et al. (2026), bioRxiv](https://www.biorxiv.org/content/10.64898/2026.09.15.751489v1), DOI: [10.64898/2026.09.15.751489](https://doi.org/10.64898/2026.09.15.751489). The full reference is in the [repository README](../README.md#preprint-and-citation).
+If this notebook is helpful in your research, please cite [Huang et al., PNAS](https://www.pnas.org/doi/10.1073/pnas.2632969123). See the [repository citation](../README.md#publication-and-citation) for the full reference.
 
 Tool documentation and citation guidance: [minimap2](https://github.com/lh3/minimap2), [samtools](https://www.htslib.org/), and [mosdepth](https://github.com/brentp/mosdepth).
