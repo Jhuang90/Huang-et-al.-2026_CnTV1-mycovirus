@@ -1,13 +1,13 @@
 # Huang-etal-2026-CnTV1-mycovirus
 Data, analyses, and resources for Huang et al. (2026) on the CnTV1 mycovirus.
 
-## Preprint and citation
+## Publication and citation
 
-This repository accompanies our [bioRxiv preprint](https://www.biorxiv.org/content/10.64898/2026.09.15.751489v1).
+This repository accompanies our [article in PNAS](https://www.pnas.org/doi/10.1073/pnas.2632969123).
 
-**If you use the code, data, or plotting files from this repository in your research, please cite the following preprint:**
+**If these scripts are helpful in your research, please cite our article.**
 
-> Huang, J., Larmore, C. J., Davenport, T. C., Averette, A. F., Choi, Y., Debat, H., Gupta, P., Babaian, A., Meneghini, M. D., Sun, S., & Heitman, J. (2026). **An ancestral mitochondrial DNA insertion disrupts RNAi and enables persistence of a novel mycovirus in *Cryptococcus neoformans*.** bioRxiv [Preprint]. https://doi.org/10.64898/2026.09.15.751489
+[Huang et al., “An ancestral mitochondrial DNA insertion disrupts RNAi and enables persistence of a novel mycovirus in *Cryptococcus neoformans*,” PNAS](https://www.pnas.org/doi/10.1073/pnas.2632969123). DOI: `10.1073/pnas.2632969123`.
 
 ## Analysis tools
 
