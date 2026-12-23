@@ -2,6 +2,8 @@
 
 This directory contains the data and configuration needed to reproduce the NRHc5010 mitochondrial-to-nuclear Circos plot.
 
+![NRHc5010 mitochondrial-to-nuclear Circos plot](5010_mtcircos_V2.png)
+
 ## Files
 
 - `NRHc5010_mt_vs_core.blast`: original mitochondrial-versus-nuclear BLAST results (23 records, standard 12-column tabular format).
