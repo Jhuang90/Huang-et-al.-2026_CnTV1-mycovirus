@@ -1,6 +1,11 @@
 # Huang-etal-2026-CnTV1-mycovirus
 Data, analyses, and resources for Huang et al. (2026) on the CnTV1 mycovirus.
 
+<p align="center">
+  <a href="assets/RNAi_NUMT_cover.jpg"><img src="assets/RNAi_NUMT_cover.jpg" alt="Cover artwork depicting RNA interference as a gate" width="420"></a>
+</p>
+<p align="center"><em>Submitted as cover art for PNAS. The editors passed on it, but we thought it was worth sharing.</em></p>
+
 ## Publication and citation
 
 This repository accompanies our [article in PNAS](https://www.pnas.org/doi/10.1073/pnas.2632969123).
