@@ -4,7 +4,7 @@ Data, analyses, and resources for Huang et al. (2026) on the CnTV1 mycovirus.
 <p align="center">
   <a href="assets/RNAi_NUMT_cover.jpg"><img src="assets/RNAi_NUMT_cover.jpg" alt="Cover artwork depicting RNA interference as a gate" width="420"></a>
 </p>
-<p align="center"><em>Submitted as cover art for PNAS. The editors passed on it, but we thought it was worth sharing.</em></p>
+<p align="center"><em>Cover artwork submitted to PNAS. It wasn’t selected, but we’re happy to share it here.</em></p>
 
 ## Publication and citation
 
