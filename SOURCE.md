@@ -49,3 +49,11 @@ The included snapshot contains the two pipeline scripts, Conda environment, docu
 - Plotting software: Circos 0.69-8
 - Inputs: NRHc5010 mitochondrial annotation and mitochondrial-versus-nuclear BLAST results
 - Dependencies and usage: [`Circos_NUMT/README.md`](Circos_NUMT/README.md)
+
+## CnTV1 inheritance heatmap
+
+- Included script: [`20260728_inheritance_noR2_BCstacked_tight.R`](inheritance/20260728_inheritance_noR2_BCstacked_tight.R)
+- Inputs: four [progeny genotype and CnTV1 status CSVs](inheritance/data/)
+- Output: [Figure 3 inheritance heatmap](inheritance/figure3_inheritance.png)
+- Tested with R 4.6.0 on macOS, ComplexHeatmap 2.28.0, ragg 1.5.2, and svglite 2.2.2
+- Usage and citation: [`inheritance/README.md`](inheritance/README.md)
