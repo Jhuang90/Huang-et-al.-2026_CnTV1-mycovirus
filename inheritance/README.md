@@ -2,6 +2,8 @@
 
 This directory contains the R script and four input CSVs used to generate the four-panel inheritance heatmap for Figure 3.
 
+![Figure 3 inheritance heatmap showing mating type, genotype, and CnTV1 status across four crosses](figure3_inheritance.png)
+
 Run from this directory on macOS with Arial installed. The PDF exports use the macOS Quartz graphics device. The script was tested with R 4.6.0, ComplexHeatmap 2.28.0, ragg 1.5.2, and svglite 2.2.2.
 
 ```r
