@@ -12,7 +12,7 @@ BiocManager::install("ComplexHeatmap")
 ```
 
 ```sh
-Rscript --vanilla 20260728_inheritance_noR2_BCstacked_tight.R
+Rscript --vanilla plot_inheritance_heatmap.R
 ```
 
 The script reads the CSVs in `data/` and writes the PDF, TIFF, PNG, and Illustrator-ready PDF and SVG to `output/`.
