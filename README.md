@@ -21,4 +21,5 @@ This repository accompanies our [article in PNAS](https://www.pnas.org/doi/10.10
 - [RIBBON RUNNER](ribbonrunner/README.md): automated whole-genome synteny pipeline that runs adjacent-pair MUMmer alignments and produces publication-quality SVG ribbon figures.
 - [mosdepth coverage notebook](mosdepth/README.md): paired-end DNA read mapping, 500 bp window depth, and genome-wide coverage plots normalized to each sample's median window depth.
 - [Circos NUMT plot](Circos_NUMT/README.md): NRHc5010 mitochondrial annotation, mitochondrial-versus-nuclear BLAST results, complete Circos V2 inputs, and regenerated PNG/SVG output.
+- [CnTV1 inheritance heatmap](inheritance/README.md): R script and input data for the four-panel Figure 3 heatmap.
 - [Sources and versions](SOURCE.md): origins, pinned commits, authorship, and licenses for all included analysis tools.
